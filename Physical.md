@@ -1,0 +1,8 @@
+* [Balance and stability](Balance-and-stability)
+* [Fine motor control](Fine-motor-control)
+* [Mobility](Mobility)
+* [Multidimensional body movement](Multidimensional-body-movement)
+* [Physical attributes](Physical-attributes)
+* [Reach](Reach)
+* [Stamina](Stamina)
+* [Strength](Strength)
