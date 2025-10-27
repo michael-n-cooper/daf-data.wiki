@@ -1,0 +1,5 @@
+* [Contractural agreements](Contractural-agreements)
+* [Financial security](Financial-security)
+* [Physical safety](Physical-safety)
+* [Privacy](Privacy)
+* [Social media use](Social-media-use)
