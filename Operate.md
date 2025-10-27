@@ -1,0 +1,6 @@
+* [Binary](Binary)
+* [Biometric](Biometric)
+* [Character / key-based](Character-key-based)
+* [Motion](Motion)
+* [Path](Path)
+* [Voice](Voice)
