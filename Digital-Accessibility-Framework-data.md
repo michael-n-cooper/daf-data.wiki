@@ -6,8 +6,8 @@ This wiki is used to develop terms and concepts for the [Digital Accessibility F
 
 # Support needed
 
-* [Adjust](Support/Adjust)
-* [Alternative](Support/Alternative)
-* [Assistive Technology](Support/AssistiveTechnology)
-* [Avoid](Support/Avoid)
-* [Default](Support/Default)
+* [Adjust](Adjust)
+* [Alternative](Alternative)
+* [Assistive Technology](AssistiveTechnology)
+* [Avoid](Avoid)
+* [Default](Default)
