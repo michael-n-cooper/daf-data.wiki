@@ -1,0 +1,6 @@
+* [Adaptive algorithms](Adaptive-algorithms)
+* [Deceptive patterns](Deceptive-patterns)
+* [Disinformation](Disinformation)
+* [Engagement algorithms](Engagement-algorithms)
+* [Personalization algorithms](Personalization-algorithms)
+* [Recognition algorithms](Recognition-algorithms)
