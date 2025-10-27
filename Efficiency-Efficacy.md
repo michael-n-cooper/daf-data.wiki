@@ -1,0 +1,7 @@
+* [Difficulty](Difficulty)
+* [Errors](Errors)
+* [Help and instructions](Help-and-instructions)
+* [Inaccuracy](Inaccuracy)
+* [Interruptions](Interruptions)
+* [Quality](Quality)
+* [Timing](Timing)
