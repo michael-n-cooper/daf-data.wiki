@@ -1,0 +1,7 @@
+* [Changes in content](Changes-in-content)
+* [Location](Location)
+* [Multidimensional content](Multidimensional-content)
+* [Notifications](Notifications)
+* [Static content](Static-content)
+* [Structure and relationships](Structure-and-relationships)
+* [Time-based content](Time-based-content)
