@@ -1,0 +1,5 @@
+* [Auditory](Auditory)
+* [Gustatory](Gustatory)
+* [Olfactory](Olfactory)
+* [Tactile](Tactile)
+* [Visual](Visual)
