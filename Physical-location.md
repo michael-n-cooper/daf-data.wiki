@@ -1,0 +1,6 @@
+* [Distractions](Distractions)
+* [Glare](Glare)
+* [Lighting](Lighting)
+* [Noise](Noise)
+* [Physical operation](Physical operation)
+* [Space](Space)
