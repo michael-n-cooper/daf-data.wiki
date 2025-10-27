@@ -1,0 +1,8 @@
+* [Auditory content](Auditory-content)
+* [Gustatory content](Gustatory-content)
+* [Implied content](Implied-content)
+* [Language-based content](Language-based-content)
+* [Numbers and numeric information](Numbers-and-numeric-information)
+* [Olfactory content](Olfactory-content)
+* [Tactile content](Tactile-content)
+* [Visual content](Visual-content)
