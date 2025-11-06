@@ -13,6 +13,12 @@
 * [Social skills](Social-skills)
 * [Test new page](Test-page)
 
+# Proposed new item: Test cognitive entry 1
+* Name: @
+* Explanation: 
+* Examples: 
+* References
+
 # Explanation
 * Description
 * Role in framework
