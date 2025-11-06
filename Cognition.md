@@ -11,6 +11,7 @@
 * [Self-regulation](Self-regulation)
 * [Sensory processing](Sensory-processing)
 * [Social skills](Social-skills)
+* [Test new page](Test-page)
 
 # Explanation
 * Description
