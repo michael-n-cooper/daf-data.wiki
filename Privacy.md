@@ -1,5 +1,4 @@
 * [Object characteristic](Characteristics)
-* [Risks](Risks)
 
 Privacy risks expose financial risks and, with geolocation, physical safety risks.
 
