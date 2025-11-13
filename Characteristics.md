@@ -7,4 +7,5 @@
   * [Understand](Understand)
 * Safety
   * [Risks](Risks)
+  * [Privacy](Privacy)
   * [Technological complexity](Technological-complexity)
