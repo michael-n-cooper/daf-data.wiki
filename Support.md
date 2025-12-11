@@ -7,3 +7,7 @@ Categories of accessibility support needed.
 * [Assistive Technology](AssistiveTechnology)
 * [Avoid](Avoid)
 * [Default](Default)
+
+# Discussion
+
+Instead of "accessible" maybe "accommodate individual needs".
